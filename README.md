@@ -1,17 +1,5 @@
 # offline_music_player
 
-A new Flutter project.
+<img width="276" height="562" alt="image" src="https://github.com/user-attachments/assets/d2ed718d-7ee1-44b6-befb-4716984bb84a" />
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="270" height="552" alt="image" src="https://github.com/user-attachments/assets/022b0c4c-c95a-4e27-adf7-92dec2818821" />
